@@ -85,6 +85,10 @@
       }
     }
   },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "forceLoginMethod": "claudeai",
   "language": "japanese",
   "spinnerTipsEnabled": false,
